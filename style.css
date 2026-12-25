@@ -1,0 +1,220 @@
+body{
+    background-color:#F8F5EF;
+    color:#8B6F5A;
+}
+.logo{
+    display:flex;
+    justify-content:center;
+    gap: 5px;
+    font-size:65px;
+    font-weight:900;
+}
+.logo span{
+    display:inline-block;
+    text-shadow:2px 4px 0 rgba(100,75,60,0.18);
+}
+.logo span:nth-child(1){
+    color:#A3B18A;
+    transform:translateY(-8px);
+}
+.logo span:nth-child(2){
+    color:#F4C6D7;
+    transform:translateY(5px);
+}
+.logo span:nth-child(3){
+    color:#C5DDF2;
+    transform:translateY(-5px);
+}
+.logo span:nth-child(4){
+    color:#C49A78;
+    transform:translateY(8px);
+}
+.logo span:nth-child(5){
+    color:#D6B8E8;
+    transform:translateY(-7px);
+}
+.logo span:nth-child(6){
+    color:#E8C77A;
+    transform:translateY(5px);
+}
+.caption{
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+.caption span:nth-child(1){
+    color:#A3B18A;
+}
+.caption span:nth-child(2){
+    color:#C49A78;
+}
+.caption span:nth-child(3){
+    color:#F0AFC5;
+}
+.caption span:nth-child(4){
+    color:#91B9D8;
+}
+.logo .plant{
+    font-size:30px;
+    align-self:center;
+    margin-left:8px;
+    filter:brightness(0.8);
+    opacity:0.85;
+    text-shadow:none;
+    transform:rotate(15deg);
+}
+.caption::before,
+.caption::after{
+    content:" ... ";
+    color:#A3B18A;
+    font-size:larger;
+}
+.add-task-section{
+    background-color:#F7E8C8;
+    border-radius:15px;
+    padding:20px;
+    margin:20px;
+    box-shadow:0 5px 15px rgba(139,111,90,0.12);
+    transition:box-shadow 0.3s ease;
+}
+.add-task-section:hover{
+    box-shadow:0 8px 20px rgba(139,111,90,0.18);
+    transform:translateY(-3px);
+    transition:0.3s ease;
+}
+.add-task-section h2{
+    color:#7D9168;
+    font-size:25px;
+    margin-bottom:20px;
+}
+.add-task-section input{
+    padding:12px;
+    border:2px solid #D8C9B8;
+    border-radius:12px;
+    color:#8B6F5A;
+    font-size:15px;
+    outline:none;
+}
+.add-task-section select{
+    padding:12px;
+    border:2px solid #D8C9B8;
+    border-radius:12px;
+    background-color:#F8F5EF;
+    color:#8B6F5A;
+    cursor:url("flower-cursor.png") 16 16,pointer;
+}
+.add-task-section button{
+    background-color:#A3B18A;
+    color:#F8F5EF;
+    border:none;
+    border-radius:12px;
+    padding:12px 12px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:url("flower-cursor.png") 16 16,pointer;
+}
+.add-task-section button:hover{
+    background-color:#879B70;
+    transform:translateY(-2px);
+    transition:0.3s ease;
+}
+body{
+    cursor:url("flower-cursor.png") 16 16,auto;
+
+}
+button{
+    cursor:url("flower-cursor.png") 16 16,pointer;
+}
+#task-list{
+    list-style:none;
+    padding:0;
+    margin:20px;
+}
+#task-list li{
+    background-color:#F7E8C8;
+    border:2px solid #E8DDD0;
+    border-radius:15px;
+    padding:18px;
+    margin-bottom:15px;
+    box-shadow:0 4px 12px rgba(139,111,90,0.10);
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+}
+.tasks-heading{
+    color:#7D9168;
+    font-size:26px;
+    margin-top:35px;
+    margin-bottom:20px;
+    margin-left:25px;
+}
+#task-list li span{
+    color:#8B6F5A;
+    font-size:16px;
+    font-weight:600;
+}
+.task-details{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+.task-actions{
+    display:flex;
+    gap:10px;
+}
+.task-actions button{
+    padding:8px 14px;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    font-weight:bold;
+}
+.task-actions button:first-child{
+    background-color:#C5DDF2;
+    color:#6D8498;
+}
+.task-actions button:last-child{
+    background-color:#F4C6D7;
+    color:#946B78;
+}
+.task-actions button:hover{
+    transform:translateY(-2px);
+    filter:brightness(0.95);
+    transition:0.2s ease;
+}
+#task-list input[type="checkbox"]{
+    accent-color:#A3B18A;
+    width:17px;
+    height:17px;
+    cursor:url("flower-cursor.png") 16 16,pointer;
+}
+.task-name{
+    color:#8B6F5A;
+    font-weight:bold;
+}
+.task-priority{
+    background-color:#F4C6D7;
+    color:#946B78;
+}
+.task-date{
+    background-color:#C5DDF2;
+    color:#6D8498;
+}
+.task-tag{
+    background-color:#DCE5CC;
+    color:#71845D;
+}
+.task-priority,
+.task-date,
+.task-tag{
+    padding:5px 12px;
+    border-radius:20px;
+    font-weight:bold;
+}
+.task-actions{
+    display:flex;
+    gap: 10px;
+    margin-left:auto;
+}

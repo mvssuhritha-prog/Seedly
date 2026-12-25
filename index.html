@@ -2,19 +2,30 @@
 <html>
   <head>
     <title> Seedly </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="🌱">
   </head>
   <body>
     
     <header>
-      <h1> Seedly </h1>
-       
-      <p>Little tasks. Lovely growth.</p>
+      <h1 class="logo">
+        <span>S</span><span>E</span><span>E</span><span>D</span><span>L</span><span>Y</span>
+        <span class="plant">🌱</span>
+      </h1>
       
-      <section>
+      <p class="caption">
+        <span>Little</span>
+        <span>tasks.</span>
+        <span>Lovely </span>
+        <span>growth.</span>
+      </p>
+      
+      <section class="add-task-section"> 
        
         <h2> Add a task</h2>
         <input type="text" id="task-input" placeholder="Enter your task here">
-        
+
+  
         <label for="priority">Priority:</label>
         
         <select id="priority">
@@ -42,19 +53,19 @@
       </section>
 
       <section>
-        <h2> My Tasks</h2>
+        <h2 class="tasks-heading"> My Tasks🌷</h2>
 
         <ul id="task-list">
           <li> 
               <input type="checkbox">
-            <div>
-              <span> Task name </span>
-              <span> priority </span>
-              <span> due date </span>
-              <span> tag </span>
+            <div class="task-details">
+              <span class="task-name"> Task name </span>
+              <span class="task-priority"> priority </span>
+              <span class="task-date"> due date </span>
+              <span class="task-tag"> tag </span>
             </div>
             
-            <div>
+            <div class="task-actions">
               <button> Edit </button>
               <button> Delete </button>
             </div>            

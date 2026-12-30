@@ -225,3 +225,50 @@ button{
 #task-list li.completed{
     background-color:#F1F4E9;
 }
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.filter-btn {
+    background-color: #F4C6D7;
+    color: #8B6F5A;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-btn:hover {
+    background-color: #E8B4C8;
+}
+
+.filter-btn.active {
+    background-color: #A3B18A;
+    color: white;
+    box-shadow: 0 3px 8px rgba(139, 111, 90, 0.15);
+}
+
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0 25px;
+}
+
+#search-input {
+    width: 300px;
+    padding: 12px 18px;
+    border: 1px solid #E8C6D2;
+    border-radius: 25px;
+    background-color: #F8F5EF;
+    color: #8B6F5A;
+    font-size: 14px;
+    outline: none;
+}
+
+#search-input:focus {
+    border-color: #D6A5B8;
+}

@@ -4,6 +4,16 @@ const taskList = document.getElementById("task-list");
 const priorityInput = document.getElementById("priority");
 const dueDateInput = document.getElementById("due-date");
 const tagInput = document.getElementById("tag");
+const searchInput = document.getElementById("search-input");
+
+searchInput.addEventListener("input", function() {
+    const activeButton = document.querySelector(".filter-btn.active");
+    const currentFilter = activeButton.dataset.filter;
+
+    filterTasks(currentFilter);
+});
+
+
 let taskBeingEdited = null;
 let taskDataBeingEdited = null;
 let tasks = [];
@@ -43,8 +53,15 @@ function displayTask(taskData){
 
     checkbox.type = "checkbox";
 
+    checkbox.checked = taskData.completed || false;
+    newTask.classList.toggle("completed", checkbox.checked);
+
     checkbox.addEventListener("change", function() {
-    newTask.classList.toggle("completed");
+    taskData.completed = checkbox.checked;
+
+    newTask.classList.toggle("completed", taskData.completed);
+
+    localStorage.setItem("tasks", JSON.stringify(tasks));
     });
 
     newTask.appendChild(checkbox);
@@ -105,7 +122,8 @@ addTaskButton.addEventListener("click", function(){
         name: task,
         priority: priorityInput.value,
         dueDate: dueDateInput.value,
-        tag: tagInput.value
+        tag: tagInput.value,
+        completed: false
    };
    
    
@@ -153,4 +171,39 @@ addTaskButton.addEventListener("click", function(){
     dueDateInput.value = "";
     tagInput.selectedIndex = 0;
     
+});
+const filterButtons = document.querySelectorAll(".filter-btn");
+function filterTasks(filter) {
+    const searchText = searchInput.value.toLowerCase();
+
+    tasks.forEach(function(taskData, index) {
+        const taskElement = taskList.children[index];
+
+        const matchesFilter =
+            filter === "all" ||
+            (filter === "pending" && !taskData.completed) ||
+            (filter === "completed" && taskData.completed);
+
+        const matchesSearch =
+            taskData.name.toLowerCase().includes(searchText);
+
+        if (matchesFilter && matchesSearch) {
+            taskElement.style.display = "";
+        } else {
+            taskElement.style.display = "none";
+        }
+    });
+}
+
+filterButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+
+        filterButtons.forEach(function(btn) {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        filterTasks(button.dataset.filter);
+    });
 });

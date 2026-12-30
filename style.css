@@ -1,6 +1,11 @@
-body{
-    background-color:#F8F5EF;
-    color:#8B6F5A;
+body {
+    background-color: #F8F5EF;
+    background-image: url("seedly-dreamybg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #8B6F5A;
 }
 .logo{
     display:flex;
@@ -271,4 +276,49 @@ button{
 
 #search-input:focus {
     border-color: #D6A5B8;
+}
+/* Seedly - Add Task pastel theme */
+
+.add-task-section {
+    background-color: #E8D8EF;
+    border: 1px solid #D8C7E5;
+    box-shadow: 0 5px 15px rgba(120, 91, 140, 0.12);
+}
+
+.add-task-section h2 {
+    color: #705B86;
+}
+
+.add-task-section input,
+.add-task-section select {
+    background-color: #F8F5EF;
+    border-color: #D8C7E5;
+}
+
+.add-task-section button {
+    background-color: #F6DCE8;
+    color: #805C70;
+}
+
+.add-task-section button:hover {
+    background-color: #EBC9DA;
+}
+
+
+.tasks-heading {
+    color: #705B86;
+    background-color: rgba(248, 245, 239, 0.9);
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 12px;
+    margin-left: 25px;
+}
+
+#task-list li {
+    background-color: #E8D8EF;
+    border: 2px solid #D8C7E5;
+}
+
+#task-list li.completed {
+    background-color: #EEE8F3;
 }
